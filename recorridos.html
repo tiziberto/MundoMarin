@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armado de Recorrido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>ARMADO DE RECORRIDO</h1>
+
+  <div class="container">
+    <div class="form-section">
+      <label for="direccion">Nueva dirección</label>
+      <input type="text" id="direccion" placeholder="Dirección">
+      <button id="agregarBtn">INGRESAR</button>
+
+      <ul class="direcciones" id="listaDirecciones">
+
+      </ul>
+    </div>
+
+    <div class="map-section">
+      <img src="source/mapa.png" alt="Mapa del recorrido">
+    </div>
+  </div>
+
+  <script>
+    // 🧠 Permite agregar nuevas direcciones automáticamente
+    document.getElementById('agregarBtn').addEventListener('click', () => {
+      const input = document.getElementById('direccion');
+      const lista = document.getElementById('listaDirecciones');
+      const valor = input.value.trim();
+
+      if (valor !== "") {
+        const li = document.createElement('li');
+        li.textContent = valor;
+        lista.appendChild(li);
+        input.value = "";
+      }
+    });
+  </script>
+</body>
+</html>

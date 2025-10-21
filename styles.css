@@ -1,0 +1,393 @@
+/* UNIVERSAL STYLES */
+
+/* Variables */
+:root {
+  --bg: #fff;
+  --text: #111;
+  --gray: #666;
+  --accent: #f2b705; /* Amarillo */
+  --accent-dark: #111;
+  --border: #ddd;
+  --font: "Inter", Arial, sans-serif;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.logo img {
+  width: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-weight: 500;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  margin-left: 1.5rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.btn-login {
+  background-color: var(--accent-dark);
+  color: white !important;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--gray);
+  margin: 0.5rem 0 2rem;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Contact Section */
+.contacto {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.contacto h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.contact-info p {
+  font-size: 1rem;
+}
+
+/* Info Section */
+.info {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.info h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.info ul {
+  list-style: none;
+}
+
+.info li {
+  color: var(--gray);
+  margin-bottom: 0.3rem;
+}
+/* ===================================
+   SECCIÓN SERVICIOS (versión compacta)
+=================================== */
+.servicios {
+  margin-top: 3rem;
+}
+
+.servicios h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.servicios-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Lista de servicios */
+.lista-servicios {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* Galería de imágenes */
+.servicios-imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.servicios-imagenes img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.servicios-imagenes img:hover {
+  transform: scale(1.03);
+}
+
+/* Info final */
+.servicios-info {
+  grid-column: 1 / -1;
+  margin-top: 2rem;
+  font-size: 1.05rem;
+  text-align: left;
+}
+
+.servicios-info p {
+  margin: 0.3rem 0;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .servicios-contenido {
+    grid-template-columns: 1fr;
+  }
+  .servicios-imagenes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* ===================================
+   LOGIN
+=================================== */
+.login {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+/* Formulario */
+.login-form {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+.login-form h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.login-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.login-form label {
+  font-weight: 600;
+}
+
+.login-form input {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--accent-dark);
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.forgot {
+  font-size: 0.9rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.forgot:hover {
+  color: var(--accent);
+}
+
+/* Logo */
+.login-logo {
+  flex: 1 1 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-logo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login {
+    flex-direction: column;
+    align-items: center;
+  }
+  .login-logo img {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 40px;
+  text-align: center;
+  background-color: #fff;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.form-section {
+  width: 250px;
+  text-align: left;
+}
+
+.form-section label {
+  display: block;
+  font-size: 1.1em;
+  margin-bottom: 8px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.form-section button {
+  width: 100%;
+  padding: 10px;
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.form-section button:hover {
+  background-color: #444;
+}
+
+.direcciones {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.map-section img {
+  width: 450px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* 📱 Diseño adaptable */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .map-section img {
+    width: 90%;
+    margin-top: 20px;
+  }
+}
